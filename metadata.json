@@ -1,0 +1,6 @@
+{
+  "name": "Exam App",
+  "description": "A Material Design 3 Expressive exam application with real-time tracking, multiple-choice questions, and a timer feature.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
